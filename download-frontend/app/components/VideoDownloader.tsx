@@ -24,7 +24,7 @@ interface VideoInfo {
 }
 
 /* 🔧 cambia esto en producción */
-const API_URL = 'http://localhost:8080';
+const API_URL = 'https://proudly-rice-petite-remain.trycloudflare.com';
 
 export default function VideoDownloader() {
   const [url, setUrl] = useState('');
